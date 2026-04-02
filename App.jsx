@@ -21,10 +21,16 @@ function App() {
     // console.log(newCompleted);
   };
 
+  const completedRemove =(id)=>{
+   const filterData = completed.filter(item => item.id !== id)
+   setCompleted(filterData)
+  }
+  // resolve 
   const resolveHandler =(r)=>{
     console.log('resove button clicked',r)
   }
 
+  // Decrease funtion
   const decreaseCount =()=>{
     setCount(count =>{
       if(count >0){
@@ -69,7 +75,7 @@ function App() {
               {completed.length === 0 && (
                 <p>Select a ticket to add to Task Status</p>
               )}
-              {<Task completed={completed} resolveHandler={resolveHandler} resolveCount={resolveCount} setResolveCount={setResolveCount} decreaseCount={decreaseCount}></Task>}
+              {<Task completed={completed} resolveHandler={resolveHandler} resolveCount={resolveCount} setResolveCount={setResolveCount} decreaseCount={decreaseCount} completedRemove={completedRemove}></Task>}
             </div>
           </div>
         </div>

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-const TaskStatus = ({comp,resolveHandler,resolveCount,setResolveCount,decreaseCount}) => {
+const TaskStatus = ({comp,resolveHandler,resolveCount,setResolveCount,decreaseCount,completedRemove,id}) => {
     // console.log(comp)
  
     const taskHandler =(t)=>{
@@ -8,6 +8,7 @@ const TaskStatus = ({comp,resolveHandler,resolveCount,setResolveCount,decreaseCo
         console.log(resolveCount)
         resolveHandler(t)
         decreaseCount()
+        completedRemove(t.id)
     }
     const {title} = comp
     return (
