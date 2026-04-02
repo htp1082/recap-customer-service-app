@@ -26,7 +26,7 @@ const CustomerService = ({ customers, count, setCount,completedHandle}) => {
   return (
     <div onClick={()=> handleProgress(customers)}>
       <div className="p-4 space-y-1.5 rounded-xl shadow-xl mt-5 bg-white">
-        <div className="flex justify-between">
+        <div className="flex justify-between  flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
           <h2 className="font-medium text-xl">{title}</h2>
           <div
             className={`${status === "open" ? "bg-[#B9F8CF]" : "bg-[#F8F3B9]"} px-4 py-1.5 rounded-2xl flex items-center gap-1.5`}
@@ -41,11 +41,11 @@ const CustomerService = ({ customers, count, setCount,completedHandle}) => {
         </div>
         <p className="text-[#627382]">{description}</p>
 
-        <div className="flex justify-between items-center">
+        <div className="flex  flex-col sm:flex-row justify-between sm:items-center gap-2 items-center">
           <div className="flex items-center justify-between gap-5">
             <p>{displayId}</p>
             <p
-              className={`${status === "open" ? "text-[#F83044]" : "text-[#FEBB0C]"}`}
+              className={`${priority === "high" ? "text-[#F83044]" : "text-[#FEBB0C]"}`}
             >
               {priority}
             </p>
