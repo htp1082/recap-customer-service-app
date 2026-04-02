@@ -1,0 +1,13 @@
+.vector-1{
+    background-image: linear-gradient(to left,#632EE3,#9F62F2),url("../../assets/vector2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.vector-2{
+    background-image: linear-gradient(to left,#54CF68,#00827A),url("../../assets/vector2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
