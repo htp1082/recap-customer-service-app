@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { toast } from 'react-toastify';
 
 const TaskStatus = ({comp,resolveHandler,resolveCount,setResolveCount,decreaseCount,completedRemove,id}) => {
     // console.log(comp)
@@ -9,6 +10,7 @@ const TaskStatus = ({comp,resolveHandler,resolveCount,setResolveCount,decreaseCo
         resolveHandler(t)
         decreaseCount()
         completedRemove(t.id)
+        toast("Complete")
     }
     const {title} = comp
     return (
